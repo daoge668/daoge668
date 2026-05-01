@@ -27,9 +27,9 @@
 ---
 ## 📊 GitHub 数据
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=daoge668&show_icons=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=daoge&show_icons=true&count_private=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=daoge668&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=daoge&layout=compact)
 
 ---
 ## 📫 联系方式
