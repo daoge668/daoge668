@@ -24,12 +24,7 @@
 - **AI 应用**：RAG、Agent、ReAct、Plan-Execute、Rerank、SSE
 - **开发工具**：Git、GitHub、Maven、IDEA
 
----
-## 📊 GitHub 数据
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=daoge&show_icons=true&count_private=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=daoge&layout=compact)
 
 ---
 ## 📫 联系方式
