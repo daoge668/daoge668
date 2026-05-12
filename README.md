@@ -15,7 +15,7 @@
 
 ## 🛠 技术栈
 
-- **编程语言**：Java、SQL
+- **编程语言**：Java Python
 - **后端框架**：Spring Boot、Spring Cloud、Spring Security、MyBatis
 - **数据库与缓存**：MySQL、Redis
 - **消息队列**：Kafka
